@@ -15,3 +15,9 @@ Download the software required for the training using the official links below.
 ## 3. Logic Analyser Software
 
 [Download Saleae Logic Software](https://www.saleae.com/downloads)
+
+## 4. Program Brain Academy Software
+
+Download the software required for the training using the official links below.
+
+After download the above file, Double click the "Program Brain Academy Setup File.bat" to get make, GCC and ARM GCC files.
