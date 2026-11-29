@@ -16,7 +16,12 @@ Download the software required for the training using the official links below.
 
 [Download Saleae Logic Software](https://www.saleae.com/downloads)
 
-## 4. Program Brain Academy Software
+
+## 4. ST link Utility Software:
+
+[Download ST link Utility Software](https://www.st.com/en/development-tools/stsw-link004.html#section-get-software-table)
+
+## 5. Program Brain Academy Software
 
 After downloading and installing the software listed above, double-click **Program Brain Academy Setup File.bat** to install Make, GCC, and ARM GCC.
 
