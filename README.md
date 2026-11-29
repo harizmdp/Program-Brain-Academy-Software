@@ -1,12 +1,17 @@
-# Program-Brain-Academy-Software
+# Program Brain Academy Software
 
-Link for VS code:
-https://code.visualstudio.com/download
+Download the software required for the training using the official links below.
 
-Link for STM32 Cube MX:
-https://www.st.com/en/development-tools/stm32cubemx.html#section-get-software-table
-Note: Don't download the STM32CubeMX2.
+## 1. Visual Studio Code
 
-Link for Logic analyser software:
-https://www.saleae.com/downloads
+[Download Visual Studio Code](https://code.visualstudio.com/download)
 
+## 2. STM32CubeMX
+
+[Download STM32CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html#section-get-software-table)
+
+> **Note:** Download **STM32CubeMX**. Do not download **STM32CubeMX2**.
+
+## 3. Logic Analyser Software
+
+[Download Saleae Logic Software](https://www.saleae.com/downloads)
