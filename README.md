@@ -18,6 +18,6 @@ Download the software required for the training using the official links below.
 
 ## 4. Program Brain Academy Software
 
-Download the software required for the training using the official links below.
+After downloading and installing the software listed above, double-click **Program Brain Academy Setup File.bat** to install Make, GCC, and ARM GCC.
 
-After download the above file, Double click the "Program Brain Academy Setup File.bat" to get make, GCC and ARM GCC files.
+Further instructions will be provided during the live online classes.
